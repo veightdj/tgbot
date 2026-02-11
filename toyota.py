@@ -23,7 +23,7 @@ if sys.platform == "win32":
     sys.stderr.reconfigure(encoding="utf-8")
 
 # --- CONFIG ---
-TELEGRAM_TOKEN = "8591774431:AAGP2p2wIyG6682kKkfcTwsnLuRZFgvDyD4"
+TELEGRAM_TOKEN = ""
 CHECK_INTERVAL = 4  # 4 секунды (<5 секунд)
 REQUEST_TIMEOUT = 6  # секунд
 SEEN_FILE = "seen_ids.txt"
@@ -474,4 +474,5 @@ async def main():
         await app.shutdown()
 
 if __name__ == "__main__":
+
     asyncio.run(main())
